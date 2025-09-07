@@ -1,0 +1,16 @@
+<div class="container">
+  <p>------------</p>
+
+  <form [formGroup]="myForm" (submit)="onSubmit()">
+    <label class="form-label">First Name</label>
+    <input
+      class="form-control"
+      type="text"
+      formControlName="firstname"
+      name="firstname"
+    />
+    <button class="btn btn-primary" [disabled]="!myForm.valid" type="submit">
+      Submit
+    </button>
+  </form>
+</div>

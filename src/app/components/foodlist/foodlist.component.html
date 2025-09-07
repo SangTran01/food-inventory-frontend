@@ -1,0 +1,25 @@
+<div class="container">
+  <h2>Food List</h2>
+
+  <table class="table table-striped table-bordered table-hover">
+    <thead>
+      <tr>
+        <th scope="col">#</th>
+        <th scope="col">Name</th>
+        <th scope="col">Category</th>
+        <th scope="col">Unit Price</th>
+        <th scope="col">Cold Storage</th>
+        <th scope="col">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr
+        *ngFor="let food of foods; let i = index"
+        app-fooditem
+        [food]="food"
+        (edit)="handleEdit(food)"
+        (delete)="handleDelete(food)"
+      ></tr>
+    </tbody>
+  </table>
+</div>

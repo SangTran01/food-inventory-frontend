@@ -1,0 +1,13 @@
+<td class="itemIdCol">{{ food?.itemId }}</td>
+<td>{{ food?.itemName }}</td>
+<td>{{ food?.category }}</td>
+<td>{{ food?.unitPrice | currency }}</td>
+<td>{{ food?.requireColdStorage ? "Yes" : "No" }}</td>
+<td class="buttons-container">
+  <button (click)="onEdit()" class="btn btn-sm btn-primary">
+    <i class="fa-solid fa-arrows-spin"></i>
+  </button>
+  <button (click)="onDelete()" class="btn btn-sm btn-danger">
+    <i class="fa-solid fa-trash"></i>
+  </button>
+</td>
